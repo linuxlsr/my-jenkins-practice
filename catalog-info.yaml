@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: my-jenkins-practice
+  description: >
+    Practicing webhooks and auto builds in Jenkins.
+  annotations:
+    github.com/project-slug: linuxlsr/my-jenkins-practice
+  tags:
+    - jenkins
+    - ci
+spec:
+  type: other
+  lifecycle: experimental
+  owner: user:linuxlsr
